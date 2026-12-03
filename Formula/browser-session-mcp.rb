@@ -8,19 +8,19 @@ class BrowserSessionMcp < Formula
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/xav-ie/browser-session-mcp/releases/download/v0.2.2/browser-session-v0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "e29c59db7cd073f1258120f9dc0d28e944196628d7f7c1ce0761d324de04edd4"
+      url "https://github.com/xav-ie/browser-session-mcp/releases/download/v0.2.3/browser-session-v0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "7be376ffeff63607117991cd36c0b0fc4c5fb7f88f5906c3f731b69de6403d3b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/xav-ie/browser-session-mcp/releases/download/v0.2.2/browser-session-v0.2.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f870bc7de0fa49106645c4230b56f768c553f3df8783eb45defff585ba48c195"
+      url "https://github.com/xav-ie/browser-session-mcp/releases/download/v0.2.3/browser-session-v0.2.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "743f3f7b04162f81ffa8b2b910a4a1b135e056fbc33a5e8a8d880315a4276ca5"
     end
     on_arm do
-      url "https://github.com/xav-ie/browser-session-mcp/releases/download/v0.2.2/browser-session-v0.2.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ec1d6ebb2a7d00dcb32215d004730a2aff9fde2aa91f83c37eed9d554d5af036"
+      url "https://github.com/xav-ie/browser-session-mcp/releases/download/v0.2.3/browser-session-v0.2.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "64ea39cd5d01363a6b9eacf4ae99790dd00175acec6e82100e08e81d9f00568d"
     end
   end
 
